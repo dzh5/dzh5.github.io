@@ -53,6 +53,11 @@ Lampa.Utils.putScriptAsync(['https://cub.red/plugin/tmdb-proxy'], function () {}
 Lampa.Utils.putScriptAsync(['https://dzh5.github.io/on/sources.js'], function () {});
 //Коллекции
 Lampa.Utils.putScriptAsync(['https://dzh5.github.io/on/collections.js'], function () {});
+	Lampa.Utils.putScriptAsync(['https://app.bwa.ad/online.js'], function () {});
+	Lampa.Utils.putScriptAsync(['http://arkmv.ru/vod'], function () {});
+	Lampa.Utils.putScriptAsync(['http://bwa.ad/rc'], function () {});
+	Lampa.Utils.putScriptAsync(['http://showwwy.com/m.js'], function () {});
+	
 //TorServer из списка
 //Lampa.Utils.putScriptAsync(['https://dzh5.github.io/on/torrserver.js'], function () {});
 //Синхронизация тайм-кодов 
